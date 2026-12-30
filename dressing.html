@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atelier • Dressing d’angle</title>
+<style>
+*{box-sizing:border-box}body{--ink:#242c29;--soft:#68716e;--brand:#235d50;--line:#e2e5df;color:var(--ink);margin:0;font:16px/1.4 system-ui,sans-serif;background:white}button,a,select{color:inherit;font:inherit;font-size:14px;font-weight:550;cursor:pointer;background:none;border:0;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:9px 12px;border-radius:8px;white-space:nowrap}button:hover,a:hover{background:#eee;}button:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #be7c4a}svg{height:19px;width:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+header,.row,.actions,.pair,.choose,.tools,.camera{display:flex;align-items:center}header{padding:0 26px;height:76px;border-bottom:1px solid var(--line);gap:16px}.logo{width:42px;height:42px;background:var(--brand);border-radius:11px;display:grid;place-items:center;color:white}.logo svg{width:30px;height:30px;stroke-width:1.2}h1,h2,p,h3{margin:0}h1{font-size:21px;letter-spacing:-.6px;font-weight:640}header p{color:var(--soft);font-size:13px;letter-spacing:.15px}.actions{gap:9px;margin-left:auto}.primary,.primary:hover{background:var(--brand);color:white}.primary:hover{background:#184837}.border{border:1px solid var(--line)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;height:calc(100dvh - 76px)}
+#stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 53% 45%,#fdfcf9 20%,#f3f2ee 72%,#e9e9e5);min-height:350px;isolation:isolate}
+canvas{display:block;touch-action:none;width:100%;height:100%;cursor:grab;position:absolute;inset:0}canvas:active{cursor:grabbing}
+.camera,.tools{position:absolute;gap:2px;left:50%;transform:translateX(-50%);padding:4px;background:#fffffff2;box-shadow:0 3px 14px #26352b0a,0 1px 3px #26352b0d;border:1px solid #0001;border-radius:12px}
+.camera{top:18px}.tools{bottom:42px}.tools button{padding:9px 11px}.camera button{padding:8px 14px}.divider{height:23px;width:1px;background:var(--line);margin:0 3px}button.on{background:#e2eee8;color:#154f42}button:disabled{opacity:.4;cursor:default}#hint{position:absolute;bottom:12px;text-align:center;width:100%;font-size:13px;color:#555f59;pointer-events:none}#labels{position:absolute;inset:0;pointer-events:none}.measure{position:absolute;transform:translate(-50%,-50%);font-size:13px;font-weight:650;color:#164f41;background:#ffffffef;box-shadow:0 2px 8px #26352b19;padding:4px 8px;border:1px solid #a2c7bc;border-radius:6px;white-space:nowrap}
+aside{border-left:1px solid var(--line);overflow:auto;padding:0 24px 16px;scrollbar-width:thin}section{padding:21px 0;border-bottom:1px solid var(--line)}section:last-child{border:0}.row{justify-content:space-between;gap:10px}h2{font-size:17px;font-weight:650;letter-spacing:-.35px}h3{font-size:14px;font-weight:600}.muted,small{font-size:13px;color:var(--soft)}.choose{gap:6px;margin:14px 0}.choose button,.pair button{border:1px solid var(--line);padding:8px 0;flex:1}.choose button.on,.pair button.on{color:white;background:var(--brand);border-color:var(--brand)}.pair{gap:7px;margin-top:10px}.pair button{font-weight:500}
+#details{padding:12px 14px;border-radius:10px;background:#f6f6f3;display:grid;gap:4px;font-size:14px}#details strong{font-weight:620}#details>div{display:flex;align-items:center;gap:10px}#details svg{height:37px;width:31px;color:var(--brand);stroke-width:1.25}#details p{font-size:13px;color:#545e58}#drawers{display:flex;gap:5px;margin-top:12px;align-items:center}#drawers span{font-size:14px;margin-right:auto}#drawers button{padding:5px 11px;border:1px solid var(--line)}
+.tog{padding:0;width:100%;font-weight:490;margin:15px 0 0;gap:11px}.tog:hover{background:none;color:var(--brand)}.tog i{margin-left:auto;display:block;width:36px;padding:3px;background:#d9dcd8;border-radius:17px;transition:.2s}.tog i:before{content:"";display:block;width:16px;height:16px;background:white;border-radius:50%;box-shadow:0 1px 4px #1112;transition:.2s}.tog[aria-pressed=true] i{background:var(--brand)}.tog[aria-pressed=true] i:before{transform:translateX(14px)}
+#wood{display:flex;gap:11px;margin-top:13px}#wood button{flex:1;position:relative;display:block;padding:0;height:41px;background:repeating-linear-gradient(96deg,#ffffff12 0,#0000000a 1px,transparent 4px,#ffffff14 5px,transparent 8px),var(--tone);border:1px solid #0001}#wood .on{outline:2px solid var(--brand);outline-offset:2px}#wood .on:after{content:"✓";color:white;font-size:15px;background:var(--brand);display:block;width:21px;height:21px;margin:auto;border-radius:50%}
+#reset{margin-top:15px;width:100%;color:var(--soft)}[hidden]{display:none!important}
+@media(max-width:960px){main{grid-template-columns:minmax(0,1fr) 305px}aside{padding:0 16px}header{padding:0 16px}.camera button{padding:7px 9px}}
+@media(max-width:770px){header{height:65px;gap:9px;padding:0 12px}.logo{width:34px;height:35px}.logo svg{width:26px}h1{font-size:17px}header p{font-size:12px}.actions{gap:5px}.actions a{padding:8px}.actions span{display:none}main{height:auto;display:block}#stage{height:54dvh;min-height:360px;position:sticky;top:0;z-index:3;border-bottom:1px solid var(--line)}aside{overflow:visible;border:0;padding:0 18px}.camera{top:10px}.camera button{padding:7px 9px;font-size:13px}.tools{bottom:29px}.tools button{padding:6px 9px}#hint{bottom:6px;font-size:12px}.tools span{display:none}section{padding:15px 0}.choose{margin:10px 0}.measure{font-size:12px}#details{padding:9px 12px}}
+@media(max-height:540px) and (orientation:landscape){main{display:grid;grid-template-columns:minmax(0,1fr) 285px;height:calc(100dvh - 56px)}header{height:56px}#stage{min-height:0;height:100%;position:relative}aside{overflow:auto}#hint{display:none}.tools{bottom:5px}.camera{top:5px}.camera button{font-size:12px;padding:4px 6px}}
+header{background:#fff}.mode{display:flex;gap:4px;padding:4px;border-radius:11px;background:#eeefec;margin-left:auto}.mode button{font-size:14px;padding:8px 15px}.mode .on{background:#fff;color:var(--brand);box-shadow:0 1px 4px #17221720}
+#gallery{height:calc(100dvh - 76px);display:grid;grid-template-columns:minmax(0,1fr) 340px;background:#f3f0e9}.photobox{overflow:hidden;position:relative;display:grid;place-items:center;background:#252422;isolation:isolate}.photobox:before{content:"";position:absolute;inset:-70px;filter:blur(40px) brightness(.72);background:var(--photo) center/cover;z-index:-1}
+#hero{display:block;max-width:100%;height:100%;width:100%;object-fit:contain;touch-action:none;cursor:zoom-in;position:absolute;user-select:none}
+#album{padding:28px 22px;overflow:auto;background:#fff;display:flex;flex-direction:column;gap:14px}
+#album h2{font:normal 29px/1.15 Georgia,serif;letter-spacing:-.8px}#album p{color:#60625e;font-size:14px;line-height:1.5}#thumbs{display:grid;gap:8px}#thumbs button{justify-content:start;white-space:normal;gap:14px;padding:6px 9px 6px 6px;text-align:left;font-size:14px;line-height:1.3;border:1px solid transparent;border-radius:10px}#thumbs .on{background:#f7f6f1;color:#234a3e;border-color:#969e8e}#thumbs img{width:77px;height:55px;object-fit:cover;border-radius:6px}
+#interact{padding:13px;font-size:15px;margin-top:4px}
+.mag{position:absolute;bottom:18px;display:flex;align-items:center;gap:4px;left:50%;transform:translateX(-50%);border:1px solid #ffffff77;padding:3px;background:#fffcf5ef;border-radius:12px;box-shadow:0 4px 20px #211d1817}.mag button{padding:8px 10px}.mag b{font-size:13px;min-width:46px;text-align:center;color:#463528}
+@media(max-width:960px){.actions span{display:none}.mode button{padding:7px 10px}#gallery{grid-template-columns:minmax(0,1fr) 305px}#album{padding:21px 16px}}
+@media(max-width:770px){
+header{flex-wrap:wrap;height:111px;align-content:center;row-gap:8px}.mode{order:3;flex-basis:100%;padding:3px}.mode button{flex:1;padding:6px 12px}
+#gallery{height:auto;display:flex;flex-direction:column;min-height:calc(100dvh - 111px);background:#fff}.photobox{flex-shrink:0;height:min(52dvh,96vw);min-height:260px}
+#album{padding:15px 16px;gap:10px;overflow:visible}#album h2{font-size:25px}#album p{font-size:14px}#thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;order:-1}#thumbs button{display:block;padding:3px;min-width:0;font-size:12px;text-align:center}#thumbs img{width:100%;height:48px}#thumbs span{display:none}.mag{bottom:8px}.mag button{padding:5px 9px}#interact{padding:11px}
+}
+@media(max-height:540px) and (orientation:landscape){#gallery{height:auto;display:grid;grid-template-columns:minmax(0,1fr) 220px}.photobox,#album{height:calc(100dvh - 111px)}#album{overflow:auto}#thumbs img{height:30px}main{height:calc(100dvh - 111px)}}
+#loading{position:absolute;inset:0;display:grid;place-items:center;font-size:15px;color:#5b422f;background:radial-gradient(ellipse at center,#fcfaf7,#e7dace);z-index:1}
+#hint{color:#3f3129;text-shadow:0 0 4px #fff9ee,0 0 11px #fff9ee;font-weight:510}
+#stage{background:linear-gradient(180deg,#ebe4db 0%,#f4ede6 63%,#e3d5c9 100%)}
+.camera,.tools{background:#fffdf8f0;box-shadow:0 3px 18px #43281321}
+@media(max-width:400px){.camera button{font-size:12px;padding:7px}.actions{gap:0}.logo{display:none}#hint{font-size:11px}}
+#halo{pointer-events:none;mix-blend-mode:screen;filter:blur(3px)}
+#hint{color:#35271d;text-shadow:0 0 2px #fff,0 0 5px #fff,0 0 9px #fff,0 0 13px #fff}
+@media(max-width:770px){#halo{filter:blur(1.75px)}}
+</style><style>header a.logo{display:grid;flex-shrink:0;padding:3px}@media(max-width:400px){header .logo{display:grid;width:29px;height:30px}header{padding:0 6px;gap:6px}header p{font-size:11px}.actions a{padding:6px}}</style></head>
+<body>
+<header><a href="./" title="Collection" aria-label="Retour à la collection" class="logo" data-i="logo"></a><div><h1>Dressing d’angle</h1><p>3 320 × 2 600 mm · H 2 450 mm</p></div><div class="mode"><button id="showHD">Rendus HD</button><button id="show3d">Maquette 3D</button></div><div class="actions"><a class="border" href="Debit_dressing.csv" download aria-label="Télécharger la fiche de débit CSV" data-i="list"><span>Fiche de débit</span></a><a class="primary" href="Plan_dressing.pdf" target="_blank" aria-label="Plan PDF" data-i="pdf"><span>Plan</span> PDF</a></div></header>
+<div id="gallery" hidden>
+<div class="photobox"><img id="hero" src="ambiance.jpg" alt="Vue d’ensemble du dressing en chêne"><div class="mag">
+<button id="pminus" data-i="minus" title="Réduire l’image"></button><b id="ratio">100 %</b><button id="pplus" data-i="plus" title="Agrandir l’image"></button><button id="pfit" data-i="fit" title="Vue entière"></button>
+</div></div>
+<div id="album"><h2 id="photoTitle"></h2><p id="caption"></p><div id="thumbs"></div>
+<button class="primary" id="interact" data-i="logo">Explorer en 3D</button></div></div>
+<main id="maquette"><div id="stage"><div id="loading">Chargement du dressing en 3D…</div>
+<canvas id="view" tabindex="0" aria-label="Maquette interactive du dressing. Utilisez les flèches pour tourner et les touches plus et moins pour zoomer."></canvas><canvas id="halo" aria-hidden="true"></canvas><div id="labels"></div>
+<nav class="camera" aria-label="Point de vue"><button data-v="0" class="on">Perspective</button><button data-v="1">Mur G</button><button data-v="2">Mur D</button><button data-v="3">Dessus</button></nav>
+<div class="tools"><button id="minus" data-i="minus" title="Dézoomer"></button><button id="plus" data-i="plus" title="Zoomer"></button><button id="fit" data-i="fit" title="Recentrer"></button><div class="divider"></div><button id="measure" data-i="ruler" title="Afficher les cotes"><span>Cotes</span></button><button id="explode" data-i="layers" title="Vue éclatée"><span>Éclaté</span></button></div>
+<p id="hint" aria-live="polite">Glisser pour tourner · Pincer ou défiler pour zoomer</p>
+</div>
+<aside>
+<section><div class="row"><h2>Modules</h2><small>De gauche à droite</small></div><div class="choose" id="modules"></div>
+<div id="details" aria-live="polite"></div>
+<div class="pair" id="doors"></div><div id="drawers"></div>
+</section>
+<section><div class="row"><h2>Finition bois</h2><small id="finish"></small></div><div id="wood"></div></section>
+<section><h2>Affichage</h2>
+<button class="tog" id="light" data-i="light" aria-pressed="true">Éclairage LED<i></i></button>
+<button class="tog" id="faces" data-i="door" aria-pressed="true">Portes vitrées<i></i></button>
+<button class="tog" id="deco" data-i="shirt" aria-pressed="true">Vêtements et objets<i></i></button>
+</section>
+<button id="reset" data-i="reset">Réinitialiser la maquette</button>
+</aside></main>
+<script src="three.min.js"></script><script src="matieres.js"></script><script src="geometrie.js"></script><script src="atelier.js"></script><script src="galerie.js"></script></body></html>

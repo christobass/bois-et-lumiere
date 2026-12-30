@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bois &amp; Lumière — Atelier de mobilier</title><meta name="theme-color" content="#faf8f3"><link rel="stylesheet" href="salon.css"></head>
+<body>
+<header><div class="inner">
+<a class="brand" href="./"><svg width="37" height="40" viewBox="0 0 40 42" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 40V20a18 18 0 0 1 36 0v20zM7 40V20a13 13 0 0 1 26 0v20M12 40V20a8 8 0 0 1 16 0v20M17 40V20a3 3 0 0 1 6 0v20"/></svg>Bois &amp; Lumière</a>
+<nav><a href="#catalogue" class="cat">Collection</a><a href="dressing.html"><i data-i="cube"></i>Dressing 3D</a><button id="favorites" aria-label="Mes favoris" aria-pressed="false"><i data-i="heart"></i><span>Favoris</span><b id="total">0</b></button></nav></div></header>
+<main>
+<section id="hero" aria-label="Sélection de la nouvelle collection">
+<div class="intro"><div class="tag">Nouveautés · MDF mélaminé</div><h1 id="title">Orée</h1><p id="sub">Console à deux tiroirs</p><button class="main" id="launch"><i data-i="cube"></i>Explorer en 3D</button>
+<div class="pages"><button id="back" aria-label="Modèle précédent"><i data-i="left"></i></button><button id="next" aria-label="Modèle suivant"><i data-i="right"></i></button><div id="markers"></div></div>
+</div><button class="heroimage" id="showcase" aria-label="Ouvrir la fiche du meuble"><img src="photos/11.webp" id="feature" alt="Console décor noyer"></button></section>
+<section id="catalogue" class="inner">
+<div class="toolbar"><h2>La collection <small id="nb">20</small></h2>
+<div class="filters"><button id="new" aria-pressed="false">MDF mélaminé</button><label><select id="rooms" aria-label="Filtrer par pièce"><option value="">Toutes les pièces</option></select><i data-i="down"></i></label></div></div>
+<a href="Collection_MDF.pdf" class="book" download><i data-i="doc"></i>Catalogue MDF mélaminé · PDF</a><div id="grid"></div><div id="empty" hidden><h3>Aucun meuble dans cette sélection</h3><p>Marquez un modèle avec le cœur pour le retrouver dans vos favoris.</p><button class="main" id="all">Voir toute la collection</button></div></section>
+</main>
+<footer class="inner"><span>Bois &amp; Lumière</span><p>Visuels de conception générés par IA · Dimensions indicatives</p></footer>
+<dialog id="product" aria-labelledby="name">
+<div class="sheet"><div class="sheetHead"><button id="close" aria-label="Fermer"><i data-i="close"></i></button><span id="model"></span><button id="pin" aria-label="Ajouter aux favoris"><i data-i="heart"></i></button></div>
+<div class="scene">
+<div id="modes"><button id="modePic">Rendu HD</button><button id="mode3d"><i data-i="cube"></i>Maquette 3D</button></div>
+<div id="photo"><img id="pic" alt="" draggable="false"></div><canvas tabindex="0" id="model3d" aria-label="Maquette en perspective. Glissez pour tourner. Utilisez les flèches ou les touches plus et moins." hidden></canvas>
+<div id="adjust"><button id="smaller" aria-label="Dézoomer"><i data-i="minus"></i></button><button id="bigger" aria-label="Zoomer"><i data-i="plus"></i></button><button id="fit" aria-label="Recentrer"><i data-i="fit"></i></button><button id="turn" aria-label="Rotation automatique" aria-pressed="false"><i data-i="turn"></i></button></div>
+</div>
+<article><div class="tag" id="room"></div><h2 id="name"></h2><h3 id="type"></h3><div id="dims"></div><div id="wood"></div>
+<p id="text"></p><details><summary>Matières proposées</summary><p id="mat"></p></details><details><summary id="difficulty"></summary><p id="note"></p></details><details><summary>Variante</summary><p id="variant"></p></details>
+<a id="save" download><i data-i="save"></i>Télécharger le visuel HD</a><p class="info">Rendu d’intention généré par IA et maquette 3D simplifiée. Vérifier les cotes et les assemblages avant fabrication.</p>
+<div class="swap"><button id="prevModel"><i data-i="left"></i>Précédent</button><button id="nextModel">Suivant<i data-i="right"></i></button></div></article>
+</div></dialog>
+<script src="collection.js"></script><script src="volumes.js"></script><script src="studio.js"></script><script src="salon.js"></script></body></html>

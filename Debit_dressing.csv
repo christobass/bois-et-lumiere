@@ -1,0 +1,52 @@
+﻿Repère;Quantité;Pièce;Dimension A (mm);Dimension B (mm);Épaisseur (mm);Matière;Emplacement / remarque
+A1;12;Joue verticale;2300;592;18;CP plaqué;2 par caisson fermé sur les côtés
+A2;6;Dessus et dessous;864;592;18;CP plaqué;Entre joues • 3 caissons de 900
+A3;6;Dessus et dessous;464;592;18;CP plaqué;Entre joues • 3 caissons de 500
+A4;6;Tablettes fixes;864;560;18;CP plaqué;Sous-faces à 718 et 1 960
+A5;6;Tablettes fixes;464;560;18;CP plaqué;Sous-faces à 718 et 1 960
+A6;4;Tablettes de D3;464;560;18;CP plaqué;Sous-faces à 390, 1 024, 1 336 et 1 648
+A7;12;Doublage de coulisse;620;510;18;CP plaqué;Deux épaisseurs par côté • G2, G3, D2
+C1;1;Bandeau G extérieur;2120;70;18;CP plaqué;De 1 200 à 3 320
+C2;1;Bandeau G intérieur;596;70;18;CP plaqué;De 604 à 1 200
+C3;1;Bandeau D;1978;70;18;CP plaqué;De 622 à 2 600
+C4;2;Joue de bandeau;604;70;18;CP plaqué;Extrémités libres • dessus ouvert
+F1;3;Fond de caisson;2300;900;8;CP plaqué;Appliqué au dos, affleurant
+F2;3;Fond de caisson;2300;500;8;CP plaqué;Appliqué au dos, affleurant
+J1;1;Fileur G;2300;96;18;CP plaqué;Départ à 604 • couvre le chant du retour
+J2;1;Fileur D;2300;78;18;CP plaqué;Départ à 622 • joint à 90°
+J3;2;Support de fileur;2300;30;30;Bois massif;Sur joues intérieures, en retrait
+N1;1;Dos de niche;2300;320;18;CP plaqué;Vertical, contre le mur G
+N2;6;Plateau de niche;320;582;18;CP plaqué;Deux angles du bout libre R 45
+N3;50;Tasseau décoratif;438;20;10;Bois massif;10 par case • centrer en hauteur
+P1;6;Vantail fini double baie;2296;447;22;Alu + verre;G2, G3 et D2 • cadre compris
+P2;2;Vantail fini simple baie;2296;496;22;Alu + verre;G1 et D1 • pivots côté opposé au coin
+S1;6;Longeron de socle;900;80;18;CP plaqué;Avant et arrière • profondeur totale 560
+S2;6;Longeron de socle;500;80;18;CP plaqué;Avant et arrière • profondeur totale 560
+S3;2;Longeron de socle;320;80;18;CP plaqué;Avant et arrière • profondeur totale 560
+S4;17;Traverse de socle;524;80;18;CP plaqué;2 par socle + 1 centrale par 900
+S5;1;Retour de socle G;158;80;18;CP plaqué;De 542 à 700
+S6;1;Retour de socle D;140;80;18;CP plaqué;De 560 à 700
+T1;28;Côté de boîte;500;110;15;CP bouleau;Deux par tiroir, longueur entière
+T2;24;Avant et dos de boîte;723;110;15;CP bouleau;G2, G3 et D2 • entre côtés
+T3;4;Avant et dos de boîte;395;110;15;CP bouleau;D3 • entre côtés
+T4;12;Fond de tiroir;753;500;12;CP bouleau;G2, G3 et D2 • sous la boîte
+T5;2;Fond de tiroir;425;500;12;CP bouleau;D3 • sous la boîte
+T6;12;Façade rapportée;788;151;18;CP plaqué;G2, G3 et D2 • prise centrale
+T7;2;Façade rapportée;460;151;18;CP plaqué;D3 • prise centrale
+H1;5;Tringles Ø 25 + 10 supports;;;;Quincaillerie;3 × 860 et 2 × 460 si embouts de 2 par côté
+H2;14 paires;Coulisses latérales, course 500;;;;Quincaillerie;Accuride DS5321-0050EC • jeu retenu 19,5 par côté
+H3;14;Tirages de tiroir centrés;;;;Quincaillerie;Saillie 20 maxi • montage sur façade de 18
+H4;8 kits;Ferrures de portes pour cadre alu;;;;Quincaillerie;Charnières, platines, butées 90°, amortisseurs et poignées
+H5;8;Vitrages sécurité bronze, inclus P1/P2;;;;Quincaillerie;Trempé 4 mm envisagé • à valider par le miroitier
+H6;12 + 2;Points d’ancrage haut, base de chiffrage;;;;Quincaillerie;2 par caisson + 2 pour N • à dimensionner selon support
+H7;20;Vis de liaison intercaissons;;;;Quincaillerie;4 par jonction • serrage 36, tête affleurante
+H8;150;Vis d’assemblage type 5 × 50;;;;Quincaillerie;CP 18, avant-trous • caissons et socles
+H9;250;Vis à fond 3,5 × 25;;;;Quincaillerie;Périmètre des dos, entraxe indicatif 150 à 180
+H10;350;Vis à bois 3,5 × 35;;;;Quincaillerie;Boîtes et fonds de tiroir • collage complémentaire
+H11;120;Vis 4 × 30;;;;Quincaillerie;Fixation façades, doublages et petits assemblages
+H12;1 lot;Vis de coulisse et de ferrure;;;;Quincaillerie;Selon plans fabricant • longueur adaptée au support
+H13;1 lot;Équerres, taquets et vis courtes;;;;Quincaillerie;24 équerres de finition + fixations de socles et de niche
+H14;1 lot;Colle D3, cales rigides, finition;;;;Quincaillerie;Chants assortis pour toutes les rives visibles
+H15;15 m;Ruban LED 24 V, blanc chaud;;;;Quincaillerie;2 700 à 3 000 K • hypothèse 6 W/m • 17 segments
+H16;17;Profilés alu avec diffuseur;;;;Quincaillerie;6 × 840, 6 × 440, 5 × 280 • total 9,08 m
+H17;1 lot;Alimentation 24 V, 75 W proposée;;;;Quincaillerie;Commande, protections, câbles et connecteurs adaptés

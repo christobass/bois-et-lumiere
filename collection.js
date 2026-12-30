@@ -1,0 +1,222 @@
+const collection=[
+ [
+  "Horizon",
+  "Mur TV suspendu",
+  "Salon",
+  "320 × 45 × 225",
+  "Avancé",
+  "Le bandeau de rangement passe sous l’écran et rejoint la vitrine. Le fond clair détache la télévision du mur, tandis que les tasseaux à gauche équilibrent la colonne vitrée.",
+  "Noyer en placage continu, parement minéral beige, verre fumé et cadre en aluminium noir.",
+  "Prévoir un fond démontable pour les prises et une sortie d’air pour les appareils. Choisir les fixations après examen du mur.",
+  "Sur un mur de 250 cm, supprimer la joue à tasseaux et réduire la vitrine avant de toucher à la largeur prévue pour l’écran."
+ ],
+ [
+  "Galets",
+  "Tables basses gigognes",
+  "Salon",
+  "110 × 70 × 38",
+  "Intermédiaire",
+  "Le bord arrondi de la grande table libère le passage près du canapé. Le plateau rond, plus bas, se glisse sous le premier ou s’en détache pour servir de table d’appoint.",
+  "Plateau minéral ton travertin, chêne teinté noyer et lames fines sur le fût de la table ronde.",
+  "Les cotes visent la grande table. Pour la petite, viser Ø 60 cm et 28 cm de haut. Tester le chevauchement en carton, en tenant compte du pied et de l’épaisseur du grand plateau.",
+  "Un stratifié effet pierre sur panneau allégé facilite le déplacement de la table dans le salon."
+ ],
+ [
+  "Sillage",
+  "Buffet à rideaux",
+  "Salle à manger",
+  "200 × 46 × 78",
+  "Avancé",
+  "Les lattes verticales contournent les extrémités du buffet. Les portes coulissent dans la courbe et laissent les verres à portée de main sans empiéter sur la zone des chaises.",
+  "Chêne fumé, poignées en métal champagne, dessus en pierre claire et niche éclairée.",
+  "Fabriquer d’abord un angle grandeur nature. Tester le rayon des rails haut et bas avec une section du rideau avant de débiter les lattes.",
+  "Pour simplifier la fabrication, conserver les deux joues courbes fixes et poser des portes battantes sur la partie plane de la façade."
+ ],
+ [
+  "Duo",
+  "Table pour six",
+  "Salle à manger",
+  "210 × 100 × 76",
+  "Intermédiaire",
+  "Deux pieds ovales en retrait dégagent les angles du plateau. Les extrémités arrondies permettent de circuler autour de la table, même lorsque les six places sont occupées.",
+  "Chêne miel à pores visibles, plateau à chant adouci et piètements en panneaux cintrés plaqués.",
+  "Tracer à taille réelle la position des six chaises et des deux pieds. Vérifier le recul des genoux et le débord du plateau avant de fixer le piètement.",
+  "Deux pieds en panneaux droits, assemblés en caissons et arrondis aux angles, donnent une silhouette proche avec moins de cintrage."
+ ],
+ [
+  "Moka",
+  "Armoire à café",
+  "Cuisine",
+  "125 × 58 × 208",
+  "Avancé",
+  "La machine reste sur le plan de travail, les tasses se rangent juste au-dessus et les réserves disparaissent sous le comptoir. L’éclairage de la niche permet de préparer le café le soir.",
+  "Noyer, vitrage bronze, profilés noirs et plan de travail en surface minérale facile à essuyer.",
+  "Mesurer la machine avec son réservoir ouvert et son bac sorti. Prévoir le passage des câbles, l’aération et un accès aux prises.",
+  "Remplacer les portes vitrées du haut par deux étagères ouvertes. Conserver le fond lavable derrière la machine."
+ ],
+ [
+  "Veillée",
+  "Lit à chevets intégrés",
+  "Chambre",
+  "340 × 218 × 120",
+  "Avancé",
+  "Le bandeau en noyer réunit le lit et les deux chevets. Le socle en retrait allège le cadre, tandis que le dossier rembourré offre un appui confortable pour lire.",
+  "Placage de noyer, tissu écru déhoussable, liseuses en métal et éclairage indirect.",
+  "Projet pour un matelas de 180 × 200 cm. Diviser la tête de lit en trois modules transportables et aligner les chevets sur la hauteur réelle du matelas.",
+  "Pour un matelas de 160 cm, réduire de 20 cm le panneau central. Les chevets peuvent garder leurs dimensions."
+ ],
+ [
+  "Grenat",
+  "Coiffeuse asymétrique",
+  "Chambre",
+  "130 × 48 × 76",
+  "Intermédiaire",
+  "La colonne de tiroirs libère de la place pour le tabouret. Le miroir ovale reprend la courbe du plateau et apporte une lumière douce à proximité du dressing.",
+  "Chêne naturel, laque grenat satinée, miroir rétroéclairé et assise en tissu bouclé.",
+  "Prévoir une fixation murale du plateau. Les cotes excluent le miroir. Présenter un gabarit du miroir au mur en position assise et contrôler le dégagement des genoux sous le tiroir.",
+  "Remplacer le caisson arrondi par un caisson droit à façades laquées. Garder le plateau arrondi côté passage."
+ ],
+ [
+  "Trait",
+  "Bureau à sous-main",
+  "Bureau",
+  "165 × 75 × 76",
+  "Intermédiaire",
+  "Le caisson porte un côté du plateau. À l’autre bout, un cadre métallique laisse passer la lumière. Le sous-main délimite une grande zone de travail sans encombrer le bureau.",
+  "Noyer, sous-main cognac et acier thermolaqué bronze foncé. Poignées fines coordonnées au pied.",
+  "Tester la hauteur avec la chaise habituelle. Commander le pied après avoir arrêté l’épaisseur du plateau et prévoir une goulotte accessible à l’arrière.",
+  "Un sous-main amovible permet de remplacer le cuir usé sans fraiser le plateau. Placer le caisson à droite si la pièce s’y prête."
+ ],
+ [
+  "Passage",
+  "Bibliothèque de séparation",
+  "Séjour",
+  "220 × 40 × 210",
+  "Avancé",
+  "Les cases ouvertes séparent le coin repas du salon tout en conservant la lumière et les vues. Les rangements bas dissimulent les objets que l’on ne souhaite pas exposer.",
+  "Chêne naturel sur les deux faces, niches en laque terre cuite et socle en retrait.",
+  "Dimensionner les tablettes selon la charge des livres. Prévoir le contreventement et faire valider un ancrage adapté avant la pose en séparation.",
+  "Contre un mur, fermer certaines cases avec un fond plaqué. Elles deviennent des niches pour les objets décoratifs."
+ ],
+ [
+  "Escale",
+  "Banc d’entrée à tiroirs",
+  "Entrée",
+  "155 × 45 × 46",
+  "Accessible",
+  "Une assise décalée laisse une tablette libre pour les clés et le téléphone. Les chaussures du jour restent accessibles dans la niche, les accessoires se rangent derrière le cannage.",
+  "Chêne doré, cannage naturel en cadre rapporté et coussin déhoussable couleur camel.",
+  "La hauteur inclut le coussin. Placer les séparations sous les zones d’assise et vérifier la rigidité du caisson avant de poser les façades.",
+  "Un premier exemplaire avec des façades pleines permet de tester les jeux des tiroirs avant de réaliser les cadres en cannage."
+ ],
+ [
+  "Orée",
+  "Console à deux tiroirs",
+  "Entrée",
+  "150 × 36 × 82",
+  "Intermédiaire",
+  "Deux joues en retrait soutiennent le bandeau de tiroirs. La tablette basse réunit les deux côtés et laisse le dessus libre pour les objets du quotidien.",
+  "MDF mélaminé. Décor noyer tabac et tablette graphite. Chants ABS assortis.",
+  "Doubler les joues pour obtenir un effet massif. Prévoir une liaison arrière et une fixation murale adaptée.",
+  "Raccourcir la console à 120 cm et conserver deux tiroirs de même largeur."
+ ],
+ [
+  "Aube",
+  "Commode à six tiroirs",
+  "Chambre",
+  "150 × 50 × 85",
+  "Intermédiaire",
+  "Trois rangées de deux tiroirs mettent le décor chêne en valeur. Le socle en retrait dégage le bas du meuble.",
+  "MDF mélaminé. Façades chêne miel et cadre graphite mat. Chants ABS assortis.",
+  "Repérer les six façades avant le débit pour garder la continuité du décor. Choisir les coulisses avant de dimensionner les caisses.",
+  "Conserver le cadre et passer les façades en noyer."
+ ],
+ [
+  "Minuit",
+  "Chevet à niche",
+  "Chambre",
+  "52 × 40 × 55",
+  "Accessible",
+  "Une niche pour le livre du soir et un tiroir pour les petits objets. Le bandeau LED éclaire l’intérieur sans encombrer le plateau.",
+  "MDF mélaminé. Structure chêne, façade beige argile. Chants ABS assortis.",
+  "Ajuster le plateau au niveau du matelas. Prévoir le passage du câble au dos avant de fermer la niche.",
+  "Réaliser deux chevets avec des décors assortis et une sortie de câble en miroir."
+ ],
+ [
+  "Ligne",
+  "Meuble TV bas",
+  "Salon",
+  "220 × 42 × 50",
+  "Intermédiaire",
+  "La tablette supérieure décalée crée une niche pour les appareils et un second niveau pour la décoration.",
+  "MDF mélaminé. Caissons graphite et pont en décor chêne doré. Chants ABS assortis.",
+  "Prévoir une sortie de câble et une ventilation derrière les appareils. Adapter le renfort sous le pont à la charge prévue.",
+  "Retourner le pont pour placer la partie basse à gauche."
+ ],
+ [
+  "Plein fil",
+  "Armoire double",
+  "Chambre",
+  "140 × 60 × 215",
+  "Avancé",
+  "Deux grands vantaux dissimulent une penderie. Les tiroirs bas restent accessibles lorsque les portes sont fermées.",
+  "MDF mélaminé. Décor noyer à fil vertical et tiroirs taupe. Chants ABS assortis.",
+  "Profondeur hors poignées. Vérifier le poids des vantaux avec le fournisseur des charnières et prévoir une fixation antibasculement.",
+  "Ajouter une séparation centrale et des tablettes sur un côté."
+ ],
+ [
+  "Halte",
+  "Îlot de service",
+  "Cuisine",
+  "185 × 90 × 92",
+  "Avancé",
+  "Un plateau en décor chêne réunit un espace de service, trois grands tiroirs et deux niches pour les bols ou les plateaux.",
+  "MDF mélaminé. Décor chêne et façades sable. Choisir un support MDF adapté à la pièce. Chants ABS assortis.",
+  "Soigner l’étanchéité des chants. Pour protéger le décor, utiliser une planche de découpe et un dessous-de-plat.",
+  "Réduire la profondeur pour en faire un buffet de service contre un mur."
+ ],
+ [
+  "Sillon",
+  "Meuble à vinyles",
+  "Salon",
+  "160 × 44 × 65",
+  "Intermédiaire",
+  "Une niche centrale accueille les disques à la verticale. Les appareils et accessoires se rangent derrière deux portes plates.",
+  "MDF mélaminé. Caisson noyer, portes vert forêt mat. Chants ABS assortis.",
+  "Mesurer les pochettes et le débattement du capot de la platine. Prévoir un passage de câbles et une aération au dos.",
+  "Ajouter des séparateurs verticaux amovibles pour les disques."
+ ],
+ [
+  "Seuil",
+  "Meuble à chaussures",
+  "Entrée",
+  "105 × 36 × 115",
+  "Intermédiaire",
+  "Les chaussures les plus utilisées se glissent dans la niche éclairée. Deux portes masquent les tablettes du haut.",
+  "MDF mélaminé. Décor chêne doré et deux façades ivoire. Chants ABS assortis.",
+  "Vérifier la profondeur avec les chaussures les plus longues. Prévoir des ouvertures de ventilation au dos et un ancrage au mur.",
+  "Passer à 42 cm de profondeur pour les grandes pointures."
+ ],
+ [
+  "Palier",
+  "Table basse à tiroir",
+  "Salon",
+  "125 × 70 × 38",
+  "Intermédiaire",
+  "Une niche traversante sépare le plateau du grand tiroir. Les joues pleines encadrent le rangement et donnent au meuble sa forme de pont.",
+  "MDF mélaminé. Décor noyer et façade graphite. Chants ABS assortis.",
+  "Doubler les panneaux visibles du pont. Choisir des coulisses adaptées à la largeur et au poids du tiroir.",
+  "Remplacer le grand tiroir par deux tiroirs plus étroits."
+ ],
+ [
+  "Trame",
+  "Bibliothèque bicolore",
+  "Bureau",
+  "90 × 36 × 185",
+  "Intermédiaire",
+  "Les séparations verticales décalées créent des cases de tailles différentes. Les portes basses dissimulent dossiers et accessoires.",
+  "MDF mélaminé. Décor chêne et panneaux olive mat. Chants ABS assortis.",
+  "Positionner les séparations selon les formats des livres, contrôler les portées et prévoir un ancrage mural.",
+  "Ajouter un second module symétrique pour habiller un mur de bureau."
+ ]
+];
